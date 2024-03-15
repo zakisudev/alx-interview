@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 """ nQueens interview question """
+import utils.session
 import sys
 
 
